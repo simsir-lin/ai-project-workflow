@@ -1,6 +1,6 @@
 ---
 name: grill
-description: 围绕用户的计划或想法进行无休止的盘问，适用于用户想对自己的思路做压力测试。
+description: 围绕用户的计划或想法进行盘问。
 disable-model-invocation: true
 ---
 
